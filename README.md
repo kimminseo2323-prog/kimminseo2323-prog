@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Minseo Kim — Data Analyst → AX. 김민서 · 데이터 분석 3년 11개월, 반복 업무를 생성형 AI로 줄입니다">
+  <img src="assets/hero.svg" width="100%" alt="Minseo Kim — Data Analyst → AX. 김민서 · 데이터 분석 4년, 반복 업무를 생성형 AI로 줄입니다">
 </p>
 
 <p>
