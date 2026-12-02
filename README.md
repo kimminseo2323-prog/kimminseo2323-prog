@@ -27,25 +27,21 @@
 
 *정부·지자체 데이터 과제와 석사 연구 — 요청을 지표로 바꾸고, 여러 기관 데이터를 맞춰, 담당자가 쓰는 결과로 넘긴 작업들입니다.*
 
-<p>
-  <a href="https://github.com/kimminseo2323-prog/seoul-park-accessibility"><img src="assets/analysis-seoul-park-accessibility.svg" width="49%" alt="서울시 공원 접근성 불평등 — 석사논문, HCI International 2026"></a>
-  <a href="https://github.com/kimminseo2323-prog/gwangyang-parking-site-selection"><img src="assets/analysis-gwangyang-parking-site-selection.svg" width="49%" alt="광양시 공영주차장 최적입지"></a>
-</p>
+<a href="https://github.com/kimminseo2323-prog/seoul-park-accessibility"><img src="assets/analysis-seoul-park-accessibility.svg" width="100%" alt="서울시 공원 접근성 불평등 — 석사논문, HCI International 2026"></a>
 
-<p>
-  <a href="https://github.com/kimminseo2323-prog/daejeon-tashu-rebalancing"><img src="assets/analysis-daejeon-tashu-rebalancing.svg" width="49%" alt="대전 공영자전거 타슈 이용패턴"></a>
-  <a href="https://github.com/kimminseo2323-prog/yangju-regional-imbalance"><img src="assets/analysis-yangju-regional-imbalance.svg" width="49%" alt="양주시 지역 내 불균형 실태"></a>
-</p>
+<a href="https://github.com/kimminseo2323-prog/gwangyang-parking-site-selection"><img src="assets/analysis-gwangyang-parking-site-selection.svg" width="100%" alt="광양시 공영주차장 최적입지"></a>
 
-<p>
-  <a href="https://github.com/kimminseo2323-prog/siheung-cultural-soc"><img src="assets/analysis-siheung-cultural-soc.svg" width="49%" alt="시흥시 문화생활 SOC 분석모형"></a>
-  <a href="https://github.com/kimminseo2323-prog/public-data-analysis-portfolio"><img src="assets/analysis-public-data-analysis-portfolio.svg" width="49%" alt="공공 데이터 과제 묶음 — 11건"></a>
-</p>
+<a href="https://github.com/kimminseo2323-prog/daejeon-tashu-rebalancing"><img src="assets/analysis-daejeon-tashu-rebalancing.svg" width="100%" alt="대전 공영자전거 타슈 이용패턴"></a>
 
-<p>
-  <a href="https://github.com/kimminseo2323-prog/seoul-waste-recycling-viz"><img src="assets/analysis-seoul-waste-recycling-viz.svg" width="49%" alt="같은 서울, 다른 재활용 — 서울시 빅데이터 활용 경진대회"></a>
-  <a href="https://github.com/kimminseo2323-prog/cv-coursework"><img src="assets/analysis-cv-coursework.svg" width="49%" alt="컴퓨터비전 과제 3건"></a>
-</p>
+<a href="https://github.com/kimminseo2323-prog/yangju-regional-imbalance"><img src="assets/analysis-yangju-regional-imbalance.svg" width="100%" alt="양주시 지역 내 불균형 실태"></a>
+
+<a href="https://github.com/kimminseo2323-prog/siheung-cultural-soc"><img src="assets/analysis-siheung-cultural-soc.svg" width="100%" alt="시흥시 문화생활 SOC 분석모형"></a>
+
+<a href="https://github.com/kimminseo2323-prog/public-data-analysis-portfolio"><img src="assets/analysis-public-data-analysis-portfolio.svg" width="100%" alt="공공 데이터 과제 묶음 — 11건"></a>
+
+<a href="https://github.com/kimminseo2323-prog/seoul-waste-recycling-viz"><img src="assets/analysis-seoul-waste-recycling-viz.svg" width="100%" alt="같은 서울, 다른 재활용 — 서울시 빅데이터 활용 경진대회"></a>
+
+<a href="https://github.com/kimminseo2323-prog/cv-coursework"><img src="assets/analysis-cv-coursework.svg" width="100%" alt="컴퓨터비전 과제 3건"></a>
 
 ## Stack
 
