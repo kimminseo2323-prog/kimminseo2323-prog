@@ -9,7 +9,7 @@
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="#FBFAF7"/>
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#grid)"/>
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="none" stroke="#E3DDD2" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="398" rx="4" fill="#0E9F8E"/>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="398" rx="20"/></clipPath><rect x="1" y="1" width="8" height="398" fill="#0E9F8E" clip-path="url(#fr)"/>
 <text x="52" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,'Apple SD Gothic Neo','Malgun Gothic',monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#0B7F72">제주 AI AGENT 챌린지 · 2인 팀장 · 리더보드 17위</text>
 <text x="50" y="122" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif,'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#141414">제주 데이터 관제실</text>
 <text x="52" y="170" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17.5" fill="#3B372F">관광·교통 이상 신호를 찾고</text><text x="52" y="197" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17.5" fill="#3B372F">원인 후보를 근거와 함께 설명하는 로컬 Agent</text>

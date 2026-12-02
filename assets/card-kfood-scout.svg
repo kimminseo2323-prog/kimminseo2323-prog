@@ -9,7 +9,7 @@
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="#FBFAF7"/>
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#grid)"/>
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="none" stroke="#E3DDD2" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="398" rx="4" fill="#E0452B"/>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="398" rx="20"/></clipPath><rect x="1" y="1" width="8" height="398" fill="#E0452B" clip-path="url(#fr)"/>
 <text x="52" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,'Apple SD Gothic Neo','Malgun Gothic',monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#C2361F">LOTTE AX CHALLENGE 2026 · 본선 진출 · 개인</text>
 <text x="50" y="122" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif,'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#141414">K-Food Scout</text>
 <text x="52" y="170" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17.5" fill="#3B372F">어떤 K-푸드를, 어느 나라에, 어떻게 팔지</text><text x="52" y="197" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17.5" fill="#3B372F">계산하고 답하는 AI 에이전트</text>

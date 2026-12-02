@@ -23,6 +23,30 @@
 
 <sub>카드를 누르면 저장소로 이동합니다. K-Food Scout은 대회 제공 데이터가 있어야 실행되는 앱이라 화면 시안을 넣었습니다. 실습: <a href="https://github.com/kimminseo2323-prog/jeju-data-mcp">jeju-data-mcp</a> — 제주 분석 도구와 검증기를 MCP 서버로 연결해 Claude Code에서 사용.</sub>
 
+## Data analysis
+
+*정부·지자체 데이터 과제와 석사 연구 — 요청을 지표로 바꾸고, 여러 기관 데이터를 맞춰, 담당자가 쓰는 결과로 넘긴 작업들입니다.*
+
+<p>
+  <a href="https://github.com/kimminseo2323-prog/seoul-park-accessibility"><img src="assets/analysis-seoul-park-accessibility.svg" width="49%" alt="서울시 공원 접근성 불평등 — 석사논문, HCI International 2026"></a>
+  <a href="https://github.com/kimminseo2323-prog/gwangyang-parking-site-selection"><img src="assets/analysis-gwangyang-parking-site-selection.svg" width="49%" alt="광양시 공영주차장 최적입지"></a>
+</p>
+
+<p>
+  <a href="https://github.com/kimminseo2323-prog/daejeon-tashu-rebalancing"><img src="assets/analysis-daejeon-tashu-rebalancing.svg" width="49%" alt="대전 공영자전거 타슈 이용패턴"></a>
+  <a href="https://github.com/kimminseo2323-prog/yangju-regional-imbalance"><img src="assets/analysis-yangju-regional-imbalance.svg" width="49%" alt="양주시 지역 내 불균형 실태"></a>
+</p>
+
+<p>
+  <a href="https://github.com/kimminseo2323-prog/siheung-cultural-soc"><img src="assets/analysis-siheung-cultural-soc.svg" width="49%" alt="시흥시 문화생활 SOC 분석모형"></a>
+  <a href="https://github.com/kimminseo2323-prog/public-data-analysis-portfolio"><img src="assets/analysis-public-data-analysis-portfolio.svg" width="49%" alt="공공 데이터 과제 묶음 — 11건"></a>
+</p>
+
+<p>
+  <a href="https://github.com/kimminseo2323-prog/seoul-waste-recycling-viz"><img src="assets/analysis-seoul-waste-recycling-viz.svg" width="49%" alt="같은 서울, 다른 재활용 — 서울시 빅데이터 활용 경진대회"></a>
+  <a href="https://github.com/kimminseo2323-prog/cv-coursework"><img src="assets/analysis-cv-coursework.svg" width="49%" alt="컴퓨터비전 과제 3건"></a>
+</p>
+
 ## Stack
 
 <img src="assets/stack.svg" width="100%" alt="AI·Agents: Claude Code, Codex, OpenAI API, Ollama, MCP, RAG / Data·SQL: Python, pandas, SQL, DuckDB, MariaDB, R / ML·Analytics: scikit-learn, LightGBM, PyTorch, 통계검정, QGIS / BI·Ship: Power BI, Streamlit, Plotly Dash, GitHub Actions, pytest">
@@ -35,38 +59,6 @@
 - 한전산업개발 신재생사업실 (2025.09– ) · 라임솔루션 빅데이터사업본부 데이터분석팀 (2022.07–2025.02)
 - 성균관대학교 정보통신대학원 빅데이터학과 석사 (2026.08) · 대진대학교 컴퓨터공학 학사
 - SQLD · ADsP
-
-</details>
-
-<details>
-<summary><b>연구 — 석사 논문 · HCI International 2026 구두 발표</b></summary>
-
-| | |
-|---|---|
-| **[seoul-park-accessibility](https://github.com/kimminseo2323-prog/seoul-park-accessibility)** | 서울시 공원 접근성의 공간 불평등 — 2SFCA, 지니계수 0.483(자치구) vs 0.768(행정동), Plotly Dash 대시보드. 석사 학위논문 · HCI International 2026 구두 발표 |
-
-</details>
-
-<details>
-<summary><b>공공 빅데이터 프로젝트 (라임솔루션) — 정부·지자체 과제 15건 중 공개 가능한 코드</b></summary>
-
-| 레포 | 내용 |
-|---|---|
-| **[gwangyang-parking-site-selection](https://github.com/kimminseo2323-prog/gwangyang-parking-site-selection)** | 100m 격자 47,422개 · 영향인자 60개 · 로지스틱 베이스라인 · P-median 입지배분 → 후보 679 → 64개 |
-| **[daejeon-tashu-rebalancing](https://github.com/kimminseo2323-prog/daejeon-tashu-rebalancing)** | 공영자전거 22개월 대여·반납 이력 정제, 통계검증, K-Means 대여소 유형화 |
-| **[yangju-regional-imbalance](https://github.com/kimminseo2323-prog/yangju-regional-imbalance)** | 7개 분야 56개 지표 표준화, 지니계수·Lorenz로 지역 불균형 평가체계 구축 |
-| **[siheung-cultural-soc](https://github.com/kimminseo2323-prog/siheung-cultural-soc)** | 카드 소비 기반 문화생활 수요·공급·접근성 지표, 4분면 분석 모형 |
-| **[public-data-analysis-portfolio](https://github.com/kimminseo2323-prog/public-data-analysis-portfolio)** | 생활인구(공주·시흥), 구비서류 NLP, 취약지역 점수, 농기계 임대, 상품권 고객, 생활업종, 정주여건, 주차 수요공급, 강남역 상권, 늘봄 수요예측 등 11건 묶음(10개 폴더, 생활인구는 공주·시흥 2건) |
-
-</details>
-
-<details>
-<summary><b>공모전 · 과제</b></summary>
-
-| | |
-|---|---|
-| **[seoul-waste-recycling-viz](https://github.com/kimminseo2323-prog/seoul-waste-recycling-viz)** | 2026 서울시 빅데이터 활용 경진대회(시각화) — 자치구 재활용률 30%p 격차를 행정동 단위로 추적한 6탭 대시보드 |
-| **[cv-coursework](https://github.com/kimminseo2323-prog/cv-coursework)** | 컴퓨터비전 과제 — 필터·Homography, EuroSAT 분류(CNN 82.46%), Mask R-CNN 파인튜닝 |
 
 </details>
 

@@ -9,7 +9,7 @@
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="#FBFAF7"/>
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="url(#grid)"/>
 <rect x="1" y="1" width="1198" height="398" rx="20" fill="none" stroke="#E3DDD2" stroke-width="2"/>
-<rect x="1" y="1" width="8" height="398" rx="4" fill="#3B5BDB"/>
+<clipPath id="fr"><rect x="1" y="1" width="1198" height="398" rx="20"/></clipPath><rect x="1" y="1" width="8" height="398" fill="#3B5BDB" clip-path="url(#fr)"/>
 <text x="52" y="70" font-family="'JetBrains Mono','SFMono-Regular',Consolas,Menlo,'Apple SD Gothic Neo','Malgun Gothic',monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#2F4AB8">개인 · 2026.10 ~ 매일 자동 운영</text>
 <text x="50" y="122" font-family="'Inter','Segoe UI','Helvetica Neue',Arial,sans-serif,'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="40" font-weight="800" letter-spacing="-1" fill="#141414">KBO Predict</text>
 <text x="52" y="170" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17.5" fill="#3B372F">12시즌 8,465경기로 승리 확률을</text><text x="52" y="197" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="17.5" fill="#3B372F">매일 예측하고 성적표까지 공개</text>
