@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="152" height="46" viewBox="0 0 152 46">
+<rect x="1" y="1" width="150" height="44" rx="12" fill="#FFFFFF" stroke="#CFC6B6" stroke-width="1.5"/>
+<text x="20" y="29" font-family="'Pretendard','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif" font-size="16" font-weight="700" fill="#141414">전체 저장소</text>
+<path d="M118 23h12m-5-5l5 5-5 5" fill="none" stroke="#141414" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
